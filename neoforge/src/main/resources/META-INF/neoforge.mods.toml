@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+#issueTrackerURL = ""
+license = "MIT"
+
+[[mods]]
+modId = "skillworks"
+version = "${version}"
+displayName = "Skillworks"
+authors = "Vortianski"
+description = '''
+Modular skill tree system mod
+'''
+logoFile = "icon.png"
+
+[[dependencies.skillworks]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.skillworks]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.skillworks]]
+modId = "vortylib"
+type = "required"
+versionRange = "[1.3.3,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[mixins]]
+config = "skillworks.mixins.json"

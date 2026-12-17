@@ -1,0 +1,22 @@
+{
+    "screen.skillworks.title": "Skillworks",
+    "key.skillworks.open": "Open Skillworks",
+    "key.categories.skillworks": "Skillworks",
+    "screen.skillworks.level": "Level: %s",
+    "screen.skillworks.skill_points": "Skill points: %s",
+    "screen.skillworks.perk_points": "Perk points: %s",
+    "screen.skillworks.experience": "Experience: %s / %s",
+    "screen.skillworks.max_level": "Maximum level",
+    "screen.skillworks.no_trees": "No available skill trees",
+    "screen.skillworks.skill_level": "Level: %s / %s",
+    "screen.skillworks.cost": "Cost: %s %s",
+    "screen.skillworks.currency.skill": "skill points",
+    "screen.skillworks.currency.perk": "perk points",
+    "screen.skillworks.requires_unlocked": "Requires %s",
+    "screen.skillworks.requires_level": "Requires %s level %s",
+    "screen.skillworks.requires_unleveled": "Requires %s to be unlearned",
+    "screen.skillworks.loading": "Synchronizing skills...",
+    "skillworks.network.registry_mismatch": "Skillworks skill definitions differ from the server. Install matching versions of the skill-providing mods.",
+    "skillworks.network.handshake_timeout": "Skillworks registry handshake timed out.",
+    "skillworks.network.required": "Skillworks is required on this server."
+}
